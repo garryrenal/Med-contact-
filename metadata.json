@@ -1,0 +1,8 @@
+{
+  "name": "MedContacts Extractor",
+  "description": "Extract medical professionals from images/rosters, storing them locally. Allows filtering by name, role, and specialty.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
